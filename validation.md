@@ -2,12 +2,12 @@
 
 ## 1. Wannier Quality (The "Trust" Check)
 We achieved excellent localization for the requested bands.
-![Spreads](figures/Fig_Credibility_Spreads.png)
+![Spreads](../artifacts/Fig_Credibility_Spreads.png)
 *Fig 1: Wannier Spread Convergence (< 30 Ang^2).*
 
 ## 2. Band Overlay (The "Accuracy" Check)
 Comparing DFT eigenvalues (black) with Wannier interpolation (red).
-![Overlay](figures/validation_dft_vs_wannier.png)
+![Overlay](../artifacts/validation_dft_vs_wannier.png)
 *Fig 2: Perfect overlay validates the model parameters and window selection.*
 
 ## 3. Methods Table

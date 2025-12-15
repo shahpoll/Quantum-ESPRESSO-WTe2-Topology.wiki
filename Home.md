@@ -1,6 +1,6 @@
 # Welcome to the 1T'-WTe₂ Topology Wiki
 
-This wiki serves as the "Textbook" companion to the [WTe2-Topology-Workflow](https://github.com/shahpoll/WTe2-Topology-Workflow) repository. Here you will find detailed physics backgrounds, step-by-step tutorials, and validation reports.
+This wiki serves as the "Textbook" companion to the [Quantum-ESPRESSO-WTe2-Topology](https://github.com/shahpoll/Quantum-ESPRESSO-WTe2-Topology) repository. Here you will find detailed physics backgrounds, step-by-step tutorials, and validation reports.
 
 ## 📚 Table of Contents
 
@@ -20,4 +20,4 @@ This wiki serves as the "Textbook" companion to the [WTe2-Topology-Workflow](htt
 *   Computational Methods Summary.
 
 ---
-*Return to [Main Repository](https://github.com/shahpoll/WTe2-Topology-Workflow)*
+*Return to [Main Repository](https://github.com/shahpoll/Quantum-ESPRESSO-WTe2-Topology)*
